@@ -6,6 +6,76 @@
     font-family: 'montaga';
 }
 
+
+.navbar {
+    min-height: 100px;
+    padding: 10px 0;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #621516;
+    color: #ffff;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+.logo-website {
+    display: flex;
+    gap: 10px;
+    margin-left: 3%;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.logo-img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    margin-right: 5%;
+    flex-wrap: wrap;
+    
+}
+
+.ul-class a {
+    text-decoration: none;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.ul-class a:hover { 
+    background-color: black;
+    color: white;
+}
+
+.li-class {
+    padding: 10px;
+    margin: 5px;
+    margin-right: -10px;
+    
+}
+
+.li-class a {
+    color: #ffff;
+    white-space: nowrap;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.container {
+    background: #F5EEE0;
+    padding: 0;
+}
 body{
     background-color:  #F5EEE0;
 }
@@ -14,14 +84,8 @@ body{
     background-color: #250203;
     min-height: 300px;
     color: white;
-    padding: 20px 20px 20px 80px;
-    padding-left: 30px;
+    padding: 20px 20px 20px 30px;
     margin-bottom: 20px;
-    /* background-image:linear-gradient(110deg, #250203 0%, #250203 calc(100% - 720px), #4a0505 calc(100% - 720px), #4a0505 calc(100% - 590px), transparent),
-    url('jajar-genjang.png'); */
-    background-size: 100% 100%, auto 100%;
-    background-position: 0 0, right center;
-    background-repeat: no-repeat, no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -46,12 +110,6 @@ body{
 }
 
 /* Layout dua kolom */
-.Isi_halaman_KEGIATAN {
-    padding: 20px 30px;
-    padding-left: 15px;
-    padding-right: 15px;
-}
-
 .baris-isi {
     display: flex;
     flex-wrap: wrap;
@@ -79,16 +137,12 @@ body{
     border-radius: 8px;
     overflow: hidden;
     margin-bottom: 15px;
-    gap: 0;
 }
 
 .tab-btn {
     flex: 1;
     padding: 15px;
-    margin: 0;
     border: none;
-    outline: none;
-    border-radius: 0;
     background-color: #b3b3b3;
     color: black;
     font-family: 'Poppins', sans-serif;
@@ -148,7 +202,6 @@ body{
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background-image: url('Hiasan.png');
     
 }
 
@@ -167,7 +220,6 @@ body{
     padding: 6px 10px;
     text-align: center;
     font-family: 'Poppins', sans-serif;
-    border: none;
 }
 
 .table1 thead th {
@@ -293,6 +345,109 @@ body{
     font-weight: 700;
 }
 
+.latarFooter {
+    background-color: #621516;
+    min-height: 280px;
+    padding-bottom: 20px;
+    width: 100%;
+    color: #ffff;
+}
+
+.topFooter {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+
+.bottomFooter {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+
+.medsos {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-top: 2%;
+    margin-left: 3%;
+}
+
+.row5 {
+    flex: 1 1 0;
+    min-width: 0;
+    list-style: none;
+    margin-top: 3%;
+}
+
+.rigthFooter {
+    display: flex;
+    flex: 2 1 0;
+    min-width: 0;
+    max-width: 600px;
+    flex-direction: column;
+    
+    margin-top: 2%;
+    margin-right: 3%;
+    gap: 4px;
+}
+
+
+/* edit text footer */
+.medsos p {
+    font-size: 20px;
+    line-height: 2;
+}
+
+.medsos a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #ffff;
+    line-height: 2;
+}
+
+.row5 a {
+    color: #ffff;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.text15 {
+    text-align: center;
+}
+
+.text16 {
+    font-size: 20px;
+    white-space: nowrap;
+    padding: 0 15px;
+    text-align: center;
+}
+
+
+.garis2 {
+    flex: 1;
+    border-top: 2px solid #F5EFE1;
+    margin-top: 10px;
+}
+
+.garis1 {
+    max-width: 600px;
+    width: 100%;
+    border-top:2px solid #F5EFE1;
+    margin-top: 10px;
+}
+
+.rigthFooter img {
+    max-width: 600px;
+    height: auto;
+    width: 100%;
+}
+@media (max-width: 1100px) {
+    .li-class {
+        padding: 6px;
+    }
 .titik {
     display: inline-block;
     width: 6px;
@@ -323,6 +478,7 @@ body{
     display: flex;
     align-items: center;
     gap: 6px;
+}
 }
 /* ===== Tablet & laptop kecil (max 1024px) ===== */
 @media (max-width: 1024px) {
