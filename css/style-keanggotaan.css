@@ -145,6 +145,7 @@
     background-color: #ffff;
     border-radius: 20px;
     box-shadow: 0px 15px rgb(62, 24, 27);
+    padding-bottom: 20px;
 }
 
 .latar {
@@ -331,6 +332,7 @@
     border-radius: 50%;
     margin-bottom: 15%;
     border: solid#250203;
+    
 }
 
 .a img, .c img {
