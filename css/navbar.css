@@ -19,12 +19,12 @@
     gap: 10px;
     margin-left: 3%;
 }
-.logo_polije {
+/* .logo_polije {
     width: 100%;
     max-width: 75px;
     height: auto;
     object-fit: contain;
-}
+} */
 
 .logo-img {
     width: 100%;
@@ -155,6 +155,11 @@ main{
     border-top:2px solid #F5EFE1;
     align-items: center;
     margin-top: 10px;
+}
+.Logo-hor {
+    width: 90px;
+    height: auto;
+    margin-left: 5px;
 }
 
 .garis1 {

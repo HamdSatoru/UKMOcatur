@@ -332,6 +332,7 @@
     border-radius: 50%;
     margin-bottom: 15%;
     border: solid#250203;
+    object-fit: cover;
     
 }
 
