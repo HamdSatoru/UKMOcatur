@@ -71,22 +71,23 @@ main{
 }
 .latarFooter {
     background-color: #621516;
-    height: 280px;
+    min-height: 280px;
+    padding-bottom: 20px;
     width: 100%;
-    margin-top: 10%;
     color: #ffff;
 }
 
 .topFooter {
     display: flex;
+    align-items: flex-start;
     justify-content: space-evenly;
-    flex-direction: row;
-    gap: 0;
 }
 
 .bottomFooter {
     display: flex;
-    justify-content:space-evenly;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-evenly;
     margin-top: 40px;
 }
 
