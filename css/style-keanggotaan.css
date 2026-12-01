@@ -172,6 +172,7 @@
     border-radius: 20px;
     align-content: center;
     line-height: 1.5;
+    margin-bottom: 50px;
 }
 
 .kotak3 {
@@ -201,7 +202,7 @@
     height: auto;
     font-family: 'poppins';
     margin-bottom: 20px;
-    margin-left: 10%;
+    margin-left: 5%;
 }
 .text2 span{
     color: rgb(248, 122, 122);
@@ -332,6 +333,7 @@
     border-radius: 50%;
     margin-bottom: 15%;
     border: solid#250203;
+    object-fit: cover;
     
 }
 

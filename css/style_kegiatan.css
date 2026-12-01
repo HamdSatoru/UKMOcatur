@@ -7,7 +7,7 @@
 }
 
 
-.navbar {
+/* .navbar {
     min-height: 100px;
     padding: 10px 0;
     width:100%;
@@ -69,7 +69,7 @@
     font-size: 16px;
     text-decoration: none;
     font-family: 'Times New Roman', Times, serif;
-}
+} */
 .container {
     background: #F5EEE0;
     padding: 0;
@@ -92,7 +92,7 @@ body{
 .Judul1{
     font-family: 'poppins';
     font-size: 12px;
-    padding-bottom: 10px;
+    padding-bottom: 10px;   
 }
 
 .Judul h4 {
@@ -106,6 +106,7 @@ body{
 .Judul p {
     font-family: 'Poppins';
     margin-left: 45px;
+    font-size: 12px;
 }
 .Judul .Judul2 {
     font-family: 'Montaga';
