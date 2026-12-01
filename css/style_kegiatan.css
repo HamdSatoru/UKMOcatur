@@ -70,8 +70,6 @@
     text-decoration: none;
     font-family: 'Times New Roman', Times, serif;
 }
-
-
 .container {
     background: #F5EEE0;
     padding: 0;
@@ -101,9 +99,14 @@ body{
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
     font-size: 45px;
-    margin-top: 40px;
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-bottom: 50px;
 }
-
+.Judul p {
+    font-family: 'Montaga';
+    margin-left: 20px;
+}
 .warna-judul {
     color: #e08a8a;
     font-family: 'poppins';
