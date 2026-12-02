@@ -1,3 +1,4 @@
+// fungsi buka tab agar bisa berpindah dari jadwal kegiatan ke bagian event 
     function bukaTab(id, tombol) {
         document.querySelectorAll('.tab-isi').forEach(function (el) {
             el.classList.remove('aktif');
