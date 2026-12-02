@@ -19,12 +19,12 @@
     gap: 10px;
     margin-left: 3%;
 }
-.logo_polije {
+/* .logo_polije {
     width: 100%;
     max-width: 75px;
     height: auto;
     object-fit: contain;
-}
+} */
 
 .logo-img {
     width: 100%;
@@ -71,22 +71,23 @@ main{
 }
 .latarFooter {
     background-color: #621516;
-    height: 280px;
+    min-height: 280px;
+    padding-bottom: 20px;
     width: 100%;
-    margin-top: 10%;
     color: #ffff;
 }
 
 .topFooter {
     display: flex;
+    align-items: flex-start;
     justify-content: space-evenly;
-    flex-direction: row;
-    gap: 0;
 }
 
 .bottomFooter {
     display: flex;
-    justify-content:space-evenly;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-evenly;
     margin-top: 40px;
 }
 
@@ -155,6 +156,11 @@ main{
     border-top:2px solid #F5EFE1;
     align-items: center;
     margin-top: 10px;
+}
+.Logo-hor {
+    width: 90px;
+    height: auto;
+    margin-left: 5px;
 }
 
 .garis1 {
