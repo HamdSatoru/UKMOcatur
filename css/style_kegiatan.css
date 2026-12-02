@@ -7,7 +7,7 @@
 }
 
 
-.navbar {
+/* .navbar {
     min-height: 100px;
     padding: 10px 0;
     width:100%;
@@ -69,7 +69,7 @@
     font-size: 16px;
     text-decoration: none;
     font-family: 'Times New Roman', Times, serif;
-}
+} */
 .container {
     background: #F5EEE0;
     padding: 0;
@@ -92,7 +92,7 @@ body{
 .Judul1{
     font-family: 'poppins';
     font-size: 12px;
-    padding-bottom: 10px;
+    padding-bottom: 10px;   
 }
 
 .Judul h4 {
@@ -100,12 +100,17 @@ body{
     font-weight: 700;
     font-size: 45px;
     margin-top: 50px;
-    margin-left: 20px;
+    margin-left: 45px;
     margin-bottom: 50px;
 }
 .Judul p {
+    font-family: 'Poppins';
+    margin-left: 45px;
+    font-size: 12px;
+}
+.Judul .Judul2 {
     font-family: 'Montaga';
-    margin-left: 20px;
+    margin-top: 10px;
 }
 .warna-judul {
     color: #e08a8a;
@@ -118,6 +123,11 @@ body{
     flex-wrap: wrap;
     gap: 30px;
     align-items: flex-start;
+}
+.baris-isi img{
+    width: 23%;
+    height: fit-content;
+
 }
 
 .kolom-kiri {
@@ -201,13 +211,11 @@ body{
 
 /* Area halaman kegiatan */
 .Isi_halaman_KEGIATAN {
-    padding: 20px 30px 100px;
+    padding: 20px 30px 0;
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    
 }
-
 /* Tabel */
 .table1 {
     width: 100%;
@@ -347,11 +355,10 @@ body{
     background: #f2c265;
     font-weight: 700;
 }
-
 .latarFooter {
     background-color: #621516;
     min-height: 280px;
-    padding-bottom: 20px;
+    padding: 20px 0;
     width: 100%;
     color: #ffff;
 }
@@ -367,7 +374,7 @@ body{
     flex-wrap: nowrap;
     align-items: center;
     justify-content: space-evenly;
-    margin-top: 40px;
+    margin-top: 20px;
 }
 
 .medsos {

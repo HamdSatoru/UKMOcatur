@@ -50,19 +50,6 @@ body {
     margin-left: 3%;
     color : white;
 }
-.hero a {
-    position: relative;
-    top: 45px;
-    margin-left: 3%;
-    background-color:#621516;
-    border-radius: 20px;
-    color: #fff;
-    text-decoration: none;
-}
-.hero a{
-    font-size: 12px;
-    padding : 5px 13px;
-}
 /* section tentang kami */
 .tentangkami{
     background-color: #cfc8b7 ;
