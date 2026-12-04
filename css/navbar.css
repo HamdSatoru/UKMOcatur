@@ -157,12 +157,16 @@ main{
     align-items: center;
     margin-top: 10px;
 }
+.logo-pol {
+    width: 10px;
+    height: auto;
+    margin-left: 5px;
+}
 .Logo-hor {
     width: 90px;
     height: auto;
     margin-left: 5px;
 }
-
 .garis1 {
     width: 600px;
     border-top:2px solid #F5EFE1;
