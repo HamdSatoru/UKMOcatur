@@ -77,7 +77,6 @@ body {
 }
 .tentangkami-left b{
     font-size: clamp(24px, 3vw, 36px);
-    /* margin-left: 25px; */
     font-family: 'Poppins';
 }
 .tentangkami-left p{
@@ -85,8 +84,6 @@ body {
     margin-top:5px;
     margin-bottom: 15px;
     font-size: 16px;
-    /* line-height: 1.5;
-    letter-spacing: 2px; */
     text-align: justify;
 }
 .tentangkami-left a {

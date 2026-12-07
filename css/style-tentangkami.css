@@ -8,7 +8,7 @@ body {
     background-color: #F5EFE1;
     width:  100%;
 }
-/* section */
+/* section judul */
 .Judul {
     background-color: #250203;
     min-height: 300px;
@@ -211,6 +211,7 @@ body {
     min-width: 20px;
     text-align: center;
 }
+/* sejarah ukmo */
 .bg-sejarah {
     width: 100%;
     height: auto;
