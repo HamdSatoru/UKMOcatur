@@ -10,7 +10,7 @@
     background-color: #F5EFE1;
 }
 
-/* judul */
+/* judul halaman */
 .judul {
     background-color: #250203;
     width: 1446px;
@@ -25,18 +25,29 @@
     color: #fff;
     justify-content: space-between
 }
+
 .judul_teks {
     width: 100%;
     max-width: 610px;
     height: auto;
     min-height: 0;
 }
+
 .panahkanan,
 .judul_utama,
 .judul_utama span {
     font-family: 'poppins';
 }
+<<<<<<< HEAD
+.deskripsi {
+    font-size: 15px;
+    line-height: 18px;
+}
+
+/* judul golongan prestasi catur*/
+=======
 /* prestasi catur */
+>>>>>>> fce008e8bb1c5160570f1e98d0605fe3ccac795b
 .catur {
     background-color: #621516;
     width: 100%;
@@ -53,6 +64,7 @@
     font-family: 'poppins';
     
 }
+/* keterangan prestasi yang di raih catur */
 .prestasi_catur {
     background-color: #fff;
     width: 100%;
@@ -64,6 +76,8 @@
     border-radius: 20px;
     box-shadow: 0px 5px rgb(181,178,171);
 }
+
+ 
 .keteranganCatur {
     width: 100%;
     display: flex;
@@ -75,8 +89,9 @@
 .keteranganCatur h5,
 .keteranganBridge h5 {
     font-family: 'poppins';
+   
 }
-
+/* Label nama kejuaraan (kartu catur ke-1: POMNAS) */ 
 .judul_prestasi {
     background-color: #621516;
     color:#fff;
@@ -98,7 +113,7 @@
     padding-left: 10px;        
     margin-top: 8%;
 }
-
+/*Label kejuaraan ke-2 (open chess tournament)*/
 .judul_prestasi2 {
     background-color: #621516;
     color:#fff;
@@ -110,6 +125,7 @@
     justify-content: center;
     align-items: center;
     display: flex;
+   
 }
 .kolom1 {
     display: grid;
@@ -118,6 +134,7 @@
     
    
 }
+/* Label kejuaraan ke-3 (PORSENI XIV 2024 putra)*/
 .judul_prestasi3 {
     background-color: #621516;
     color:#fff;
@@ -130,6 +147,7 @@
     align-items: center;
     display: flex;
 }
+/*Label kejuaraan ke-4 (PORSENI XIV 2024 putri)*/
 .judul_prestasi4 {
     background-color: #621516;
     color:#fff;
@@ -142,6 +160,7 @@
     align-items: center;
     display: flex;
 }
+/* Label kejuaraan ke-5 (PORSENI XV 2026)*/
 .judul_prestasi5 {
      background-color: #621516;
     color:#fff;
@@ -161,7 +180,7 @@
     justify-content: space-around;
     
 }
-
+/* judul golongan prestasi bridge*/
 .bridge {
     background-color: #621516;
     width: 100%;
@@ -177,6 +196,7 @@
     margin-top: 10%;
     font-family: 'poppins';
 }
+/*keterangan prestasi yang diraih bridge*/
 .prestasi_bridge {
     background-color: #621516;
     width: 100%;
@@ -196,7 +216,7 @@
     padding: 20px;
     
 }
-
+/* Label kejuaraan bridge ke-1(porseni XII 2022)*/
 .kolom2 .judul_prestasi1 {
     background-color: #F5D7A1;
     color:#621516;
@@ -218,7 +238,7 @@
     padding-left: 10px;        
     margin-top: 8%;
 }
-
+/* Label kejuaraan bridge ke-2 (PORSENI XIV 2024)*/
 .kolom2 .judul_prestasi2 {
     background-color: #F5D7A1;
     color:#621516;
@@ -235,9 +255,8 @@
     display: grid;
     gap: 15px;
     align-content: start;
-    
-   
 }
+/*Label kejuaraan bridge ke-3 (asean bridge club championship)*/
 .kolom2 .judul_prestasi3 {
     background-color: #F5D7A1;
     color:#621516;
@@ -250,6 +269,7 @@
     align-items: center;
     display: flex;
 }
+/*Label kejuaraan bridge ke-4 (porseni xv 2026)*/
 .kolom2 .judul_prestasi4 {
     background-color: #F5D7A1;
     color:#621516;
@@ -266,26 +286,22 @@
 .judul_teks {
     width: 610px;
 }
-
+/* judul teks 1*/
 .panahkanan{
     font-size: 12px;
     margin-bottom: 10px;
 }
-
+/* judul teks 2*/
 .judul_utama {
     font-size: 48px;
     margin-bottom: 15px;
 
 }
-
-.deskripsi {
-    font-size: 15px;
-    line-height: 18px;
-}
+ 
 .judul_utama span {
     color: rgb(226, 133, 133);
 }
-
+/*FOTO DOKUMENTASI CATUR*/
 .prestasi_catur img {
     height: auto;
     width: 38.6%;
@@ -293,6 +309,7 @@
     object-fit: cover;
     
 }
+/* FOTO DOKUMNETASI BRIDGE*/
 .prestasi_bridge img {
     height: auto;
     width: 38.6%;
