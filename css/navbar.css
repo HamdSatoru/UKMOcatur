@@ -29,7 +29,7 @@
 .logo-img {
     width: 100%;
     max-width: 75px;
-    height: auto;
+    height: 200px;
     object-fit: contain;
 }
 .navbar ul {
