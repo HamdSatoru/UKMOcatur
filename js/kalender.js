@@ -9,7 +9,7 @@
         document.getElementById(id).classList.add('aktif');
         tombol.classList.add('active');
     }
-
+// KALENDER
     var NAMA_BULAN = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
     var NAMA_HARI = ['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
 
