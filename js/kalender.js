@@ -46,9 +46,6 @@
                     kelas += ' hari-ini';
                 }
             }
-            // if (i % 7 === 2 || i % 7 === 4 ) {
-            //     kelas += ' latihan';
-            // }
             html += '<div class="' + kelas + '">' + teks + '</div>';
         }
 
