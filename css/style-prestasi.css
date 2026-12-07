@@ -38,16 +38,12 @@
 .judul_utama span {
     font-family: 'poppins';
 }
-<<<<<<< HEAD
 .deskripsi {
     font-size: 15px;
     line-height: 18px;
 }
 
 /* judul golongan prestasi catur*/
-=======
-/* prestasi catur */
->>>>>>> fce008e8bb1c5160570f1e98d0605fe3ccac795b
 .catur {
     background-color: #621516;
     width: 100%;
