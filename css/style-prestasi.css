@@ -10,6 +10,7 @@
     background-color: #F5EFE1;
 }
 
+/* judul */
 .judul {
     background-color: #250203;
     width: 1446px;
@@ -35,6 +36,7 @@
 .judul_utama span {
     font-family: 'poppins';
 }
+/* prestasi catur */
 .catur {
     background-color: #621516;
     width: 100%;

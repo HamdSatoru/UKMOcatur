@@ -1,7 +1,7 @@
 .navbar {
-    height: 100px;
+    height: 100px; 
     width:100%;
-    display: flex;
+    display:flex;
     justify-content: space-between;
     align-items: center;
     background-color: #621516;
@@ -19,12 +19,6 @@
     gap: 10px;
     margin-left: 3%;
 }
-/* .logo_polije {
-    width: 100%;
-    max-width: 75px;
-    height: auto;
-    object-fit: contain;
-} */
 
 .logo-img {
     width: 100%;
@@ -144,9 +138,8 @@ main{
     text-align: center;
 }
 
-.text16 {
-    font-size:20px;
-    width: 375px;
+.bottomFooter p {
+    font-size: 15px;
     text-align: center;
 }
 
@@ -158,7 +151,7 @@ main{
     margin-top: 10px;
 }
 .logo-pol {
-    width: 10px;
+    width: 30px;
     height: auto;
     margin-left: 5px;
 }
