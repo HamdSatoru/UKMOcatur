@@ -259,6 +259,12 @@ body{
     background: #f2c265;
     font-weight: 900;
 }
+.kotak li{
+    color:  #e08a8a;
+    list-style-type: square;
+    margin-left: 20px;
+    margin-top: 10px;
+}
 
 @media (max-width: 1100px) {
     .li-class {
