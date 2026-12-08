@@ -1,14 +1,3 @@
-// fungsi buka tab agar bisa berpindah dari jadwal kegiatan ke bagian event 
-    function bukaTab(id, tombol) {
-        document.querySelectorAll('.tab-isi').forEach(function (el) {
-            el.classList.remove('aktif');
-        });
-        document.querySelectorAll('.tab-btn').forEach(function (el) {
-            el.classList.remove('active');
-        });
-        document.getElementById(id).classList.add('aktif');
-        tombol.classList.add('active');
-    }
 // KALENDER
     var NAMA_BULAN = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
     var NAMA_HARI = ['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
@@ -46,6 +35,9 @@
                     kelas += ' hari-ini';
                 }
             }
+            if (i % 7 === 2 || i % 7 === 4 ) {
+                kelas += ' latihan';
+            }
             html += '<div class="' + kelas + '">' + teks + '</div>';
         }
 
@@ -63,3 +55,15 @@
     };
 
     gambarKalender();
+
+    // fungsi buka tab agar bisa berpindah dari jadwal kegiatan ke bagian event 
+    function bukaTab(id, tombol) {
+        document.querySelectorAll('.tab-isi').forEach(function (el) {
+            el.classList.remove('aktif');
+        });
+        document.querySelectorAll('.tab-btn').forEach(function (el) {
+            el.classList.remove('active');
+        });
+        document.getElementById(id).classList.add('aktif');
+        tombol.classList.add('active');
+    }
